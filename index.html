@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 02 - Aula 04</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Bloco de Notas Avançado</h1>
+    <p>Suas anotações são salvas automaticamente. A "Anotação Permanente" fica salva para sempre, e o "Rascunho" apenas nesta sessão.</p>
+    <fieldset>
+        <legend>Anotação Permanente</legend>
+        <textarea id="anotacao" cols="30" rows="10"></textarea>
+        <span id="contador">0 caracteres</span><br><br>
+        <button id="limpar-anotacao">Limpar</button>
+    </fieldset>
+    <fieldset>
+        <legend>Rascunho da Sessão</legend>
+        <textarea id="rascunho" cols="30" rows="10"></textarea>
+        <button id="limpar-rascunho">Limpar</button>
+    </fieldset>
+    <button id="exportar">Exportar Anotação Permanente</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
